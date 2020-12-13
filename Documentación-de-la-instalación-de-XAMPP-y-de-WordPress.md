@@ -2,3 +2,18 @@ Antes de instalar XAMPP hay que tener en cuenta estos requerimientos antes de em
 Una vez tengamos todo lo necesario podemos proceder con la instalación. 
 Una vez podemos realizar la instalación nos saldrá la siguiente pantalla.
 
+Clicamos sobre Next y nos aparecerán los diferentes componentes que deseamos instalar.
+
+El siguiente paso será elegir los servidores que queremos. 
+
+En el siguiente paso nos solicitará la ruta donde deseamos instalar todos nuestros paquetes. Por defecto la ruta donde lo instala es «c:\xampp\«.
+
+En algún momento de la instalación, el firewall de Windows nos preguntará si deseamos permitir conexiones del servidor Apache. Deberemos concederle los permisos correspondientes para poder funcionar.
+
+Una vez llegado al final de la instalación nos preguntará si queremos iniciar el Panel de Control de XAMPP. Le decimos que si para iniciarlo.
+
+Una vez iniciado podremos ver una pantalla como la que se mostrara a continuación. Los servicios vendrán detenidos, así que para iniciarlos deberemos clicar sobre Start.
+
+Para comprobar el correcto funcionamiento de nuestro servidor Apache abriremos un navegador web y teclearemos http://localhost.
+
+Y una vez hecho todo lo anterior ya tendremos instalado XAMPP. 
