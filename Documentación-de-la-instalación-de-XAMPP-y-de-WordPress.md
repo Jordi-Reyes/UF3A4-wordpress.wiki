@@ -17,3 +17,14 @@ Una vez iniciado podremos ver una pantalla como la que se mostrara a continuaci√
 Para comprobar el correcto funcionamiento de nuestro servidor Apache abriremos un navegador web y teclearemos http://localhost.
 
 Y una vez hecho todo lo anterior ya tendremos instalado XAMPP. 
+
+Las versiones que he utilizado para realizar este trabajo son las siguientes: 
+
+XAMPP:
+PHP:
+MySQL:
+Apache:
+WordPress:
+Sistema Operativo en donde se instala la aplicaci√≥n:
+ 
+
