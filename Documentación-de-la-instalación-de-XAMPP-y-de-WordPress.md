@@ -20,11 +20,15 @@ Y una vez hecho todo lo anterior ya tendremos instalado XAMPP.
 
 Las versiones que he utilizado para realizar este trabajo son las siguientes: 
 
-XAMPP:
+XAMPP: v3.2.4 
 PHP:
 MySQL:
 Apache:
 WordPress:
 Sistema Operativo en donde se instala la aplicación:
+
+Después de la instalación de XAMPP toca configurar el phpMyAdmin para poder empezar con la instalación de WordPress. En el navegador tendremos que escribir local host, todo esto hay que hacerlo con los servidores de XAMPP encendidos por que si no no te dejara entrar, una vez dentro tendremos que hacer clic donde pone phpMyAdmin. Dentro del phpMyAdmin tendremos que crear una base de datos y una tabla dentro de esa base de datos. 
+
+
  
 
