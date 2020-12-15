@@ -2,7 +2,7 @@ Antes de instalar XAMPP hay que tener en cuenta estos requerimientos antes de em
 Una vez tengamos todo lo necesario podemos proceder con la instalación. 
 Una vez podemos realizar la instalación nos saldrá la siguiente captura. 
 Clicamos sobre Next y nos aparecerán los diferentes componentes que deseamos instalar.
-
+![]( a856637ac1d63fadbbc936ddabc943a082ad23f8)
 El siguiente paso será elegir los servidores que queremos. 
 
 En el siguiente paso nos solicitará la ruta donde deseamos instalar todos nuestros paquetes. Por defecto la ruta donde lo instala es «c:\xampp\«.
