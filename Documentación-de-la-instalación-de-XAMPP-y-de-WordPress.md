@@ -1,7 +1,7 @@
 Antes de instalar XAMPP hay que tener en cuenta estos requerimientos antes de empezar con su instalación, los requisitos mínimos recomendados son 256 MB de RAM para un sitio web de un único ordenador y 85 MB de almacenaje, aunque esto no baste para un sitio público frecuentado o un sitio con subidas de archivos habilitadas. Algunos usuarios han comentado que han ejecutado MediaWiki sobre ordenadores con poca memoria como 48 MB de RAM. El tamaño de instalación puede reducirse en unos 50Mb para una instalación de desarrollo, y en unos 26Mb para una instalación normal de usuario final.
 Una vez tengamos todo lo necesario podemos proceder con la instalación. 
 Una vez podemos realizar la instalación nos saldrá la siguiente captura. 
-
+![](https://github.com/Jordi-Reyes/UF3A4-wordpress/commit/a856637ac1d63fadbbc936ddabc943a082ad23f8)
 Clicamos sobre Next y nos aparecerán los diferentes componentes que deseamos instalar.
 
 El siguiente paso será elegir los servidores que queremos. 
@@ -21,11 +21,11 @@ Y una vez hecho todo lo anterior ya tendremos instalado XAMPP.
 Las versiones que he utilizado para realizar este trabajo son las siguientes: 
 
 XAMPP: v3.2.4 
-PHP:
-MySQL:
-Apache:
-WordPress:
-Sistema Operativo en donde se instala la aplicación:
+PHP: v7.4.13
+MySQL: v8.0.22
+Apache: v2.4.46
+WordPress: v5.6
+Sistema Operativo en donde se instala la aplicación: Windows 10
 
 Después de la instalación de XAMPP toca configurar el phpMyAdmin para poder empezar con la instalación de WordPress. En el navegador tendremos que escribir local host, todo esto hay que hacerlo con los servidores de XAMPP encendidos por que si no no te dejara entrar, una vez dentro tendremos que hacer clic donde pone phpMyAdmin. Dentro del phpMyAdmin tendremos que crear una base de datos y una tabla dentro de esa base de datos. 
 
