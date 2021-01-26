@@ -41,6 +41,6 @@ Sistema Operativo en donde se instala la aplicación: Windows 10
 
 Después de la instalación de XAMPP toca configurar el phpMyAdmin para poder empezar con la instalación de WordPress. En el navegador tendremos que escribir local host, todo esto hay que hacerlo con los servidores de XAMPP encendidos por que si no no te dejara entrar, una vez dentro tendremos que hacer clic donde pone phpMyAdmin. Dentro del phpMyAdmin tendremos que crear una base de datos y una tabla dentro de esa base de datos. 
 
-
+![phpadmin](https://github.com/Jordi-Reyes/UF3A4-wordpress/blob/main/Captura%20phpMyAdmin%201.PNG)
  
 
