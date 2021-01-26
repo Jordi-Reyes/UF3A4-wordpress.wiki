@@ -52,3 +52,34 @@ Después de la instalación de XAMPP toca configurar el phpMyAdmin para poder em
 ![wordpress](https://github.com/Jordi-Reyes/UF3A4-wordpress/blob/main/Captura%20wordpress%203.PNG)
 
 ![wordpress](https://github.com/Jordi-Reyes/UF3A4-wordpress/blob/main/Captura%20wordpress%204.PNG)
+
+Glosario:
+
+Back end
+PHP: Es un lenguaje de código abierto muy popular especialmente adecuado para el desarrollo web y que puede ser incrustado en HTML.  La mayor parte del núcleo del software de WordPress está escrito en PHP, lo que hace al PHP un lenguaje muy importante para la comunidad de WordPress. La ruta seria la siguiente https://tudominio.com/wp-admin
+
+Front end 
+El Front end es la parte de una web que conecta e interactúa con los usuarios que la visitan. Es la parte visible, la que muestra el diseño, los contenidos y la que permite a los visitantes navegar por las diferentes páginas mientras lo deseen. 
+
+Database 
+VaultPress: Este plugin fue creado por el fundador de WordPress, que también creó Automatic. Puedes estar tranquilo, sabiendo que todas las mejores prácticas fueron tenidas en cuenta al hacer este plugin. Lo mejor es que la copia de seguridad se ejecuta en tiempo real, guardando cada cambio que hagas. También puede realizar una copia de seguridad diaria automatizada y enviar los resultados a tu computadora.
+
+htdocs
+Su directorio es C: / xampp / htdocs . Es en esta carpeta donde guardaremos todos los archivos y sitios que hagamos utilizando PHP. La carpeta htdocs tiene también algunos archivos y subcarpetas que se han creado al instalar Xampp. En esta carpeta es necesario hacer unos cambios para poder instalar wordpress en local. 
+
+PHP
+Es un lenguaje de código abierto muy popular especialmente adecuado para el desarrollo web y que puede ser incrustado en HTML.  La mayor parte del núcleo del software de WordPress está escrito en PHP, lo que hace al PHP un lenguaje muy importante para la comunidad de WordPress. La ruta seria la siguiente https://tudominio.com/wp-admin
+
+phpMyAdmin
+Es una herramienta escrita en PHP con la intención de manejar la administración de MySQL a través de páginas web, utilizando un navegador web. Actualmente puede crear y eliminar Bases de Datos, crear, eliminar y alterar tablas, borrar, editar y añadir campos, ejecutar cualquier sentencia SQL, administrar claves en campos, administrar privilegios, exportar datos en varios formatos y está disponible en 72 idiomas. Es necesario crearle a WordPress una base de datos en phpMyAdmin. 
+
+Role
+Un rol en términos de accesibilidad se refiere a un indicador de atajo de un patrón específico de IU. ARIA brinda un vocabulario de patrones que podemos usar a través del atributo role en cualquier elemento HTML.
+
+Web Server
+es un programa informático que procesa una aplicación del lado del servidor, realizando conexiones bidireccionales o unidireccionales y síncronas o asíncronas con el cliente y generando o cediendo una respuesta en cualquier lenguaje o aplicación del lado del cliente. El código recibido por el cliente es renderizado por un navegador web. Para la transmisión de todos estos datos suele utilizarse algún protocolo. Generalmente se usa el protocolo HTTP. 
+
+Widget
+Social Icons Widget by WPZOOM:  Con este widget mostraremos los iconos con nuestras redes sociales enlazados a los distintos perfiles para que puedan llegar fácilmente y con un poco de suerte seguirnos.
+El widget es muy completo ya que permite personalizar los iconos de las redes sociales en cuanto a posición, tamaño, separación, colores y decidir el orden en que se muestran.
+
