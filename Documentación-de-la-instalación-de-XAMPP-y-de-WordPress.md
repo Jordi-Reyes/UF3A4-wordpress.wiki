@@ -6,7 +6,7 @@ Una vez podemos realizar la instalación nos saldrá la siguiente captura.
 
 Clicamos sobre Next y nos aparecerán los diferentes componentes que deseamos instalar.
 
-![xampp](https://github.com/Jordi-Reyes/UF3A4-wordpress/blob/main/Captura%20xampp%202.PNG)
+
 
 El siguiente paso será elegir los servidores que queremos. 
 
