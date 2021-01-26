@@ -3,7 +3,7 @@ Una vez tengamos todo lo necesario podemos proceder con la instalación.
 Una vez podemos realizar la instalación nos saldrá la siguiente captura. 
 ![](![xampp](https://github.com/Jordi-Reyes/UF3A4-wordpress/blob/main/Captura%20xampp%201.PNG))
 Clicamos sobre Next y nos aparecerán los diferentes componentes que deseamos instalar.
-
+![xampp](https://github.com/Jordi-Reyes/UF3A4-wordpress/blob/main/Captura%20xampp%202.PNG)
 El siguiente paso será elegir los servidores que queremos. 
 
 En el siguiente paso nos solicitará la ruta donde deseamos instalar todos nuestros paquetes. Por defecto la ruta donde lo instala es «c:\xampp\«.
