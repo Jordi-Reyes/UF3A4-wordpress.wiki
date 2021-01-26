@@ -56,7 +56,7 @@ Después de la instalación de XAMPP toca configurar el phpMyAdmin para poder em
 Glosario:
 
 Back end
-PHP: Es un lenguaje de código abierto muy popular especialmente adecuado para el desarrollo web y que puede ser incrustado en HTML.  La mayor parte del núcleo del software de WordPress está escrito en PHP, lo que hace al PHP un lenguaje muy importante para la comunidad de WordPress. La ruta seria la siguiente https://tudominio.com/wp-admin
+Es la parte de una aplicación que no se ve, por decirlo de alguna manera es la trastienda. Es toda la parte de configuración de la aplicación web.  
 
 Front end 
 El Front end es la parte de una web que conecta e interactúa con los usuarios que la visitan. Es la parte visible, la que muestra el diseño, los contenidos y la que permite a los visitantes navegar por las diferentes páginas mientras lo deseen. 
