@@ -20,6 +20,8 @@ En algún momento de la instalación, el firewall de Windows nos preguntará si 
 
 Una vez llegado al final de la instalación nos preguntará si queremos iniciar el Panel de Control de XAMPP. Le decimos que si para iniciarlo.
 
+![xampp](https://github.com/Jordi-Reyes/UF3A4-wordpress/blob/main/Captura%20xampp%208.PNG)
+
 Una vez iniciado podremos ver una pantalla como la que se mostrara a continuación. Los servicios vendrán detenidos, así que para iniciarlos deberemos clicar sobre Start.
 
 ![xampp](https://github.com/Jordi-Reyes/UF3A4-wordpress/blob/main/Captura%20xampp%209.PNG)
