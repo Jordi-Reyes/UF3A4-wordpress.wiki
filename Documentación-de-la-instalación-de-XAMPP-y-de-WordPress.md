@@ -46,3 +46,5 @@ Después de la instalación de XAMPP toca configurar el phpMyAdmin para poder em
 ![phpadmin](https://github.com/Jordi-Reyes/UF3A4-wordpress/blob/main/Captura%20phpMyAdmin%202.PNG)
 
 ![wordpress](https://github.com/Jordi-Reyes/UF3A4-wordpress/blob/main/Captura%20wordpress%201.PNG)
+
+![wordpress](https://github.com/Jordi-Reyes/UF3A4-wordpress/blob/main/Captura%20wordpress%202.PNG)
