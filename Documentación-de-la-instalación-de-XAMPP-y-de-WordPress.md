@@ -22,6 +22,8 @@ Una vez llegado al final de la instalación nos preguntará si queremos iniciar 
 
 Una vez iniciado podremos ver una pantalla como la que se mostrara a continuación. Los servicios vendrán detenidos, así que para iniciarlos deberemos clicar sobre Start.
 
+![xampp](https://github.com/Jordi-Reyes/UF3A4-wordpress/blob/main/Captura%20xampp%209.PNG)
+
 Para comprobar el correcto funcionamiento de nuestro servidor Apache abriremos un navegador web y teclearemos http://localhost.
 
 Y una vez hecho todo lo anterior ya tendremos instalado XAMPP. 
